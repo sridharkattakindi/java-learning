@@ -1,0 +1,8 @@
+target/
+build/
+.gradle/
+.idea/
+.env
+.env.*
+*.class
+*.log
